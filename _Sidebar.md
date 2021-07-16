@@ -1,6 +1,6 @@
 [Getting started](./Home)
 - [Configuration](./Home#Configuration)
-- [Logging](./Home.md#Logging)
+- [Logging](./Home#Logging)
   
 [Clients](./Clients)
 - [Data Client](./Clients#Data-Client)
