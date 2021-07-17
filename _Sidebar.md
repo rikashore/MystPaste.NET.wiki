@@ -16,3 +16,7 @@
 - [Paste](./Models#Paste)
 - [Pasty](./Models#Pasty)
 - [Edit](./Models#Edit)
+  
+[Enums](./Enums)
+- [EditType](./Enums#EditType)
+- [ExpiresIn](./Enums#ExpiresIn)
