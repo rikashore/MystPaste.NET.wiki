@@ -7,3 +7,12 @@
 - [Time Client](./Clients#Time-Client)
 - [User Client](./Clients#User-Client)
 - [Paste Client](./Clients#Paste-Client)
+
+[Models](./Models)
+- [User](./Models#User)
+- [Authenticated User](./Models#Authenticated-User)
+- [Language](./Models#Language)
+- [Timestamp](./Models#Timestamp)
+- [Paste](./Models#Paste)
+- [Pasty](./Models#Pasty)
+- [Edit](./Models#Edit)
