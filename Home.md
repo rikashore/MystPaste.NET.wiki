@@ -1,4 +1,13 @@
-Welcome to the MystPaste.NET wiki!  
+Welcome to the MystPaste.NET wiki!
+
+## Installation ##
+
+To install MystPaste, run the following command in your terminal
+```bash
+dotnet add package MystPaste.NET
+```
+
+You should always have the latest version of the library. To check the latest version you can see the [NuGet](https://www.nuget.org/packages/MystPaste.NET) listing.
 
 ## Getting Started ##  
 

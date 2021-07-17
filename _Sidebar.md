@@ -1,4 +1,5 @@
 [Getting started](./Home)
+- [Installation](./Home#Installation)
 - [Configuration](./Home#Configuration)
 - [Logging](./Home#Logging)
   
