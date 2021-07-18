@@ -21,3 +21,7 @@
 [Enums](./Enums)
 - [EditType](./Enums#EditType)
 - [ExpiresIn](./Enums#ExpiresIn)
+
+[Guides](./Guides)
+- [Unix Timestamp](./Timestamp)
+- [Paste Form Builder](./PasteFormBuilder)
