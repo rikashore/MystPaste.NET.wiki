@@ -58,12 +58,12 @@ Represents a unix timestamp for when a paste expires
 |  OwnerId          | The ID of the owner of this paste             | string                         |
 |  Title            | The title of the paste                        | string                         |
 |  CreatedAt        | Unix timestamp for when the paste was created | ulong                          |
-|  ExpiresIn        | Unix timestamp when the paste will expire     | string                         |
+|  ExpiresIn        | Unix timestamp when the paste will expire     | ExpiresIn                      |
 |  DeletesAt        | Unix timestamp for when the paste will delete | ulong                          |
 |  Stars            | The amount of stars this paste has            | ulong                          |
 |  IsPrivate        | Whether the paste is private                  | bool                           |
 |  IsPublic         | Whether the paste is public                   | bool                           |
-|  Encrypted        | Whether the paste is Encrypted                | bool                           |
+|  IsEncrypted      | Whether the paste is Encrypted                | bool                           |
 |  Tags             | The tags of this post                         | List\<string>                  |
 |  Pasties          | A list of the pasties of this paste           | List\<Pasty>                   |
 |  Edits            | A list of the edits of this paste             | List\<Edit>                    |

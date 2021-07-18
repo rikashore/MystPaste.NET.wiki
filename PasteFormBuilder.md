@@ -31,15 +31,15 @@ pfb.WithExpiresIn(ExpiresIn.TwoDays);
 Sets whether the paste is private. Requires auth which can be set through the `WithAuth` method
 
 ```cs
-pfb.WithIsPrivate(true);
+pfb.Private();
 ```
 
-#### WithIsPublic ####
+#### Public ####
 
 Sets whether the paste is public. Requires auth which can be set through the `WithAuth` method
 
 ```cs
-pfb.WithIsPublic(true);
+pfb.Public();
 ```
 
 #### WithTags ####
@@ -111,8 +111,8 @@ var newPaste = await myst.Paste.PostPasteAsync(pfb);
 var pfb = new PasteFormBuilder()
     .WithTitle("Test")
     .WithExpiresIn(ExpiresIn.OneMonth)
-    .WithIsPrivate(true)
-    .WithIsPublic(false)
+    .Private()
+    .Public()
     .WithTags("a", "testing")
     .WithPasties(new List<Pasty> 
     {
